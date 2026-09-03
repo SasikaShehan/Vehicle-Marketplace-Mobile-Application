@@ -1,5 +1,4 @@
 node_modules/
-.env
 .DS_Store
 dist/
 build/
@@ -14,4 +13,4 @@ coverage/
 *.mobileprovision
 *.orig.*
 .idea/
-.vscode/
+config.bat
